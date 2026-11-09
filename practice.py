@@ -150,3 +150,23 @@ def input_int(num):
         except ValueError:
             pass
         print("Введите целое число.")
+
+Matrix = matrix()
+
+def hand_create():
+    a = input_n('a')
+    b = input_n('b')
+    min = input_int('min')
+    max = input_int('max')
+    if isinstance(min, int) and isinstance(max, int) and min > max:
+        print("min>max")
+        print("Матрица не создана")
+        return
+    if min is None and max is None:
+        return Matrix.create_matrix(a, b)
+    elif max is None:
+        return Matrix.create_matrix(a, b, min)
+    elif min is None:
+        return Matrix.create_matrix(a, b, max=max)
+    else:
+        return Matrix.create_matrix(a, b, min, max)
