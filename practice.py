@@ -5,6 +5,7 @@ def create_matrix(a, b, min=1, max=100):
     matrix = np.random.randint(min, max, size=(a, b))
     return matrix
 
+
 class matrix:
 
     def __init__(self):
@@ -231,5 +232,5 @@ def main():
         else:
             print("Неверный пункт меню.")
 
-if __name__ == "__main__":
+if __name__ == "__mmmm__":
     main()
