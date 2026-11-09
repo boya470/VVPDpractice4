@@ -170,3 +170,66 @@ def hand_create():
         return Matrix.create_matrix(a, b, max=max)
     else:
         return Matrix.create_matrix(a, b, min, max)
+
+def main():
+    menu = (
+        "\n1 - Создать матрицу\n"
+        "2 - Разделить каждый элемент на наибольший по модулю элемент в матрице\n"
+        "3 - Симметрично заменить элементы относительно побочной диагонали\n"
+        "4 - Удалить строку и столбец с минимальным(и) элементом(ами)\n"
+        "5 - Строки с хотя бы одной цифрой 10\n"
+        "6 - Сумма элементов всех строк не содержащих 0\n"
+        "7 - Показать матрицу\n"
+        "0 - Выход\n"
+    )
+    while True:
+        print(menu)
+        choice = input("Выбор: ").strip()
+        if choice == "1":
+            print(
+        "\n1 - Создать матрицу по умолчанию (5*5, 0-100)\n"
+        "2 - Настроить размерность и интервалы чисел\n"
+        "3 - Ручное создание\n"
+        "enter - Назад\n"    
+        )
+            choice2 = input("Выбор: ").strip()
+            if choice2 == "1":
+                Matrix.create_matrix(5, 5, 0, 100)
+            elif choice2 == "2":
+                hand_create()
+            elif choice2 == "3":
+                Matrix.hand_create_m()
+        elif choice == "2":
+            Matrix.task_14()
+
+        elif choice == "3":
+            Matrix.task_30()
+
+        elif choice == "4":
+            Matrix.task_32()
+
+        elif choice == "5":
+            Matrix.task_16()
+
+        elif choice == "6":
+            Matrix.task_31()
+
+        elif choice == "7":
+            try:
+                print(f"Ваша матрица \n{Matrix}")
+            except Exception:
+                print("Матрица еще не создана")
+                pass
+        elif choice == "0":
+            print(Fore.RED + Style.BRIGHT + r"""
+ /\_/\
+( o.o )
+ > ^ <
+""")
+            print(Style.RESET_ALL)
+            break
+        else:
+            print("Неверный пункт меню.")
+
+if __name__ == "__main__":
+    main()
