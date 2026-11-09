@@ -97,3 +97,32 @@ class matrix:
         print(self.matrix)
         return print(f"Сумма всех элементов строк без 0: {sum(sumilka)}")
     
+    def task_32(self):
+        oldmatrix = self.matrix
+        fmt = lambda x: np.array2string(x, formatter={'int': '{:>3}'.format}, max_line_width=200)
+        try:
+            m = min([min(self.matrix[i]) for i in range(len(self.matrix))])
+        except Exception:
+            print("В матрице нет элементов:(")
+            return self.matrix
+        print(f"Минимальный элемент {m}")
+        r, t = np.where(self.matrix == m)
+        p = dict(zip((r + 1).tolist(), (t + 1).tolist()))
+        r, t = np.unique(r), np.unique(t)        
+        r, t = r.tolist(), t.tolist()
+        list.sort(r, reverse=True)
+        list.sort(t, reverse=True)
+        try:
+            self.matrix = np.delete(self.matrix, r, axis=0)
+            self.matrix = np.delete(self.matrix, t, axis=1)
+        except Exception:
+            print('Ошибка удаления')
+            return self.matrix
+
+        matrix_width = len(fmt(oldmatrix).split('\n')[0])
+        print(f'Удалены следующие строки:столбцы : {p}')
+        print(fmt(oldmatrix))
+        print("│".center(matrix_width))
+        print("│".center(matrix_width))
+        print("▼".center(matrix_width))
+        print(fmt(self.matrix))
