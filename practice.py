@@ -232,5 +232,5 @@ def main():
         else:
             print("Неверный пункт меню.")
 
-if __name__ == "__main__":
+if __name__ == "__mmmm__":
     main()
