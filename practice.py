@@ -5,6 +5,8 @@ def create_matrix(a, b, min=1, max=100):
     matrix = np.random.randint(min, max, size=(a, b))
     return matrix
 
+print("hello")
+
 class matrix:
 
     def __init__(self):
