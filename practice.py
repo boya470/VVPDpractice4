@@ -63,3 +63,11 @@ class matrix:
         if len((np.unique(rows) + 1).tolist()) == 0:
             return print("Нет строк с элементом 10")
         return print(f"Номера строк с элементом 10: {(np.unique(rows) + 1).tolist()}")
+
+    def task_30(self):
+        if self.matrix is None:
+            return print("Матрица не создана")       
+        self.matrix = self.matrix[::-1, ::-1].T
+        print(f"Новая матрица: \n{self.matrix}")
+        return self.matrix
+    
