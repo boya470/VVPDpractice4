@@ -55,4 +55,11 @@ class matrix:
         self.matrix = np.round(self.matrix/y, decimals=2)
         print(f"Матрица разделена на больший по модулю ({y}), новая матрица: \n{self.matrix}")
         return self.matrix
-    
+
+    def task_16(self):
+        if self.matrix is None:
+            return print("Матрица не создана")
+        rows = np.where(self.matrix == 10)[0]
+        if len((np.unique(rows) + 1).tolist()) == 0:
+            return print("Нет строк с элементом 10")
+        return print(f"Номера строк с элементом 10: {(np.unique(rows) + 1).tolist()}")
