@@ -126,3 +126,27 @@ class matrix:
         print("│".center(matrix_width))
         print("▼".center(matrix_width))
         print(fmt(self.matrix))
+
+def input_n(num):
+    print(f"Введите {num}: ")
+    while True:
+        try:
+            value = int(input())
+            if value > 0:
+                return value
+        except ValueError:
+            pass
+        print("Введите положительное целое число.")
+
+def input_int(num):
+    print(f"Введите {num}(enter - значение по умолчанию): ")
+    while True:
+        try:
+            value = input()
+            if value == "":
+                return None
+            value = int(value)
+            return value
+        except ValueError:
+            pass
+        print("Введите целое число.")
