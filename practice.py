@@ -42,3 +42,17 @@ class matrix:
         print(f"Матрица: \n{self.matrix}")
         return self.matrix  
     
+    def task_14(self):
+        if self.matrix is None:
+            return print("Матрица не создана")
+        matrixabs = abs(self.matrix)
+        try:   
+            y = max([max(matrixabs[i]) for i in range(len(matrixabs))])
+        except Exception:
+            print("Пустая матрица?")
+            return self.matrix
+        
+        self.matrix = np.round(self.matrix/y, decimals=2)
+        print(f"Матрица разделена на больший по модулю ({y}), новая матрица: \n{self.matrix}")
+        return self.matrix
+    
