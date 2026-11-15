@@ -1,10 +1,6 @@
 from random import randint
 import numpy as np
 from colorama import Fore, Style
-def create_matrix(a, b, min=1, max=100):
-    matrix = np.random.randint(min, max, size=(a, b))
-    return matrix
-
 
 class matrix:
 
@@ -13,7 +9,7 @@ class matrix:
 
     def __str__(self):
         if self.matrix is None:
-            return print("Матрица не создана")
+            print("Матрица не создана")
         else:
             return str(self.matrix)
         
@@ -94,7 +90,6 @@ class matrix:
                 if a > 0:
                     short.append(a)
             sumilka.append(sum(short))
-        #print(dict(zip((np.unique(rows) + 1).tolist(), sumilka)))
         print(self.matrix)
         return print(f"Сумма всех элементов строк без 0: {sum(sumilka)}")
     
@@ -217,9 +212,9 @@ def main():
 
         elif choice == "7":
             try:
-                print(f"Ваша матрица \n{Matrix}")
+                print(f"Ваша матрица \n{Matrix.matrix}")
             except Exception:
-                print("Матрица еще не создана")
+                
                 pass
         elif choice == "0":
             print(Fore.RED + Style.BRIGHT + r"""
@@ -232,5 +227,5 @@ def main():
         else:
             print("Неверный пункт меню.")
 
-if __name__ == "__mmmm__":
+if __name__ == "__main__":
     main()
