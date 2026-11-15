@@ -1,3 +1,4 @@
+print("Изменение в ветке main")
 from random import randint
 import numpy as np
 from colorama import Fore, Style
