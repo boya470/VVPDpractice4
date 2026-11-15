@@ -1,4 +1,4 @@
-print("Изменение в ветке main")
+print("Изменение в ветке tt")
 from random import randint
 import numpy as np
 from colorama import Fore, Style
@@ -231,4 +231,3 @@ def main():
 if __name__ == "__main__":
     main()
 
-print("hai lttpo")
