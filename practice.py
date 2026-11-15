@@ -9,7 +9,7 @@ class matrix:
 
     def __str__(self):
         if self.matrix is None:
-            print("Матрица не создана")
+            return "Матрица не создана"
         else:
             return str(self.matrix)
         
