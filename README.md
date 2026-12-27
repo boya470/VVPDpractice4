@@ -1,10 +1,6 @@
 # VVPDpractice4
 
-Практическая работа №4 по дисциплине ВВПД — консольное приложение на Python для создания и обработки матриц.
-
-![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-2.x-013243?logo=numpy&logoColor=white)
-![Colorama](https://img.shields.io/badge/Colorama-0.4-4B8BBE)
+Практическая работа №4 по ВВПД — консольное приложение на Python для создания и обработки матриц.
 
 ## Возможности
 
@@ -145,4 +141,4 @@ git pull --rebase origin main
 
 ## Автор
 
-Erockiy Aleksey — GitHub: [@boya470](https://github.com/boya470)
+Erotskiy Aleksey — GitHub: [@boya470](https://github.com/boya470)
